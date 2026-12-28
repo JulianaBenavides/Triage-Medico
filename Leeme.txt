@@ -1,0 +1,21 @@
+=========================================================
+SISTEMA DE TRIAJE MÉDICO CON API COGNITIVA (HUGGING FACE)
+=========================================================
+
+Requisitos previos:
+- Tener instalado Java 11 o superior.
+- Conexión a Internet para la consulta de la API Cognitiva.
+
+Pasos para ejecutar el proyecto:
+
+1. Abrir la terminal o consola en esta carpeta.
+2. Compilar el servidor Java:
+   javac ServidorTriaje.java
+
+3. Ejecutar el servidor Java:
+   java ServidorTriaje
+
+   (Verificará el mensaje: "🚀 Servidor Java de Triaje activo en http://localhost:8080")
+
+4. Abrir el archivo "index.html" en cualquier navegador web (Chrome, Edge, Firefox).
+5. Probar ingresando descripciones de síntomas en la casilla de texto.
